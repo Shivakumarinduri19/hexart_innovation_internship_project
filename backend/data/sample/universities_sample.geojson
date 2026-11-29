@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.3980, 17.4927] },
+      "properties": { "name": "JNTU Hyderabad", "amenity": "university" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.4747, 17.4435] },
+      "properties": { "name": "University of Hyderabad", "amenity": "university" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.4867, 17.4126] },
+      "properties": { "name": "Osmania University", "amenity": "university" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [78.3814, 17.4927] },
+      "properties": { "name": "BITS Pilani Hyderabad", "amenity": "university" }
+    }
+  ]
+}
